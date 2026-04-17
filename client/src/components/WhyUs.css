@@ -1,0 +1,62 @@
+/* ─── Why Us ─── */
+.whyus {
+  background: var(--navy-900);
+}
+
+.whyus__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.whyus__content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.whyus__features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.whyus__feature {
+  padding: 24px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  animation: fadeInUp 0.6s ease both;
+}
+
+.whyus__feature-icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.whyus__feature-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.whyus__feature-desc {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .whyus__inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 500px) {
+  .whyus__features {
+    grid-template-columns: 1fr;
+  }
+}
